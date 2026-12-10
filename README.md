@@ -107,3 +107,12 @@ python -m streamlit run app.py
 ## License
 
 This project is licensed under the terms of the `LICENSE` file in this repository.
+
+---
+
+# 👨‍💻 Authors
+
+- [@Vikrant0207](https://github.com/Vikrant0207)
+- [@Bhumi-24](https://github.com/Bhumi-24)
+- [@MerinaSonowal](https://github.com/MerinaSonowal)
+- [@prabhakarhijam](https://github.com/prabhakarhijam)
